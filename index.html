@@ -4,9 +4,9 @@
 <style>body{font-family:Segoe UI,Arial,sans-serif;max-width:760px;margin:40px auto;padding:0 20px;line-height:1.6;color:#222}h1{color:#0d47a1}a{color:#0d47a1}</style></head>
 <body>
 <h1>SqlCloudBackup</h1>
-<p>SqlCloudBackup is a Windows desktop tool that makes scheduled, encrypted backups of SQL Server databases on the user's own computer and uploads them to the user's own Google Drive.</p>
+<p>SqlCloudBackup is a Windows desktop tool that makes scheduled backups of SQL Server databases on the user's own computer and uploads them to the user's own Google Drive.</p>
 <ul>
-<li>Backups are compressed and encrypted (7-Zip, AES-256) on the user's computer before upload.</li>
+<li>Backups are compressed on the user's computer before upload, and encrypted (7-Zip, AES-256) if the user sets a backup password.</li>
 <li>Files are uploaded only to the Google Drive account the user signs in with, into a folder created by the app.</li>
 <li>The app uses the <code>drive.file</code> permission, so it can only see and manage files it created itself.</li>
 </ul>
