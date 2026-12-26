@@ -4,14 +4,14 @@
 <style>body{font-family:Segoe UI,Arial,sans-serif;max-width:760px;margin:40px auto;padding:0 20px;line-height:1.6;color:#222}h1,h2{color:#0d47a1}</style></head>
 <body>
 <h1>Privacy Policy</h1>
-<p>Last updated: December 22, 2026</p>
+<p>Last updated: December 26, 2026</p>
 <p>SqlCloudBackup ("the app") is a desktop application that runs entirely on the user's own Windows computer. This policy explains how the app handles data.</p>
 <h2>Google user data the app accesses</h2>
 <p>When the user connects a Google account, the app requests the <code>https://www.googleapis.com/auth/drive.file</code> scope. With it, the app can only create, read, and delete files that the app itself created in the user's Google Drive. It cannot see any other files in the user's Drive. The app also reads the account's email address and storage quota to show them to the user and to keep enough free space.</p>
 <h2>How the data is used</h2>
-<p>The app uses this access only to upload the user's own encrypted database backup files to the user's own Google Drive, verify that each upload is complete (size and MD5), and remove the oldest backups created by the app when the user's configured storage limit is reached.</p>
+<p>The app uses this access only to upload the user's own database backup files to the user's own Google Drive, verify that each upload is complete (size and MD5), and remove the oldest backups created by the app when the user's configured storage limit is reached.</p>
 <h2>Storage and sharing</h2>
-<p>The app has no server. No data, files, credentials, or usage information are sent to the developer or to any third party. The Google sign-in token is stored only on the user's computer, encrypted with Windows DPAPI. Backup files are encrypted on the user's computer before upload; the encryption password never leaves the computer.</p>
+<p>The app has no server. No data, files, credentials, or usage information are sent to the developer or to any third party. The Google sign-in token is stored only on the user's computer, encrypted with Windows DPAPI. Backup files are compressed on the user's computer before upload. If the user sets a backup password, they are also encrypted there (AES-256), and that password never leaves the computer.</p>
 <h2>Limited use</h2>
 <p>The app's use of information received from Google APIs adheres to the <a href="https://developers.google.com/terms/api-services-user-data-policy">Google API Services User Data Policy</a>, including the Limited Use requirements.</p>
 <h2>Removing access</h2>
